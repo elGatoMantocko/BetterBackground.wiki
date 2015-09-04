@@ -25,5 +25,7 @@ My wallpaper on my desktop is boring and I am too lazy to go find a new one.
 *On Windows*
 
 A. Desktop client that interacts with users background image/background directory
+
 B. Web app that allows channel browsing
+
 C. Server that syncs user accounts from the web app to the desktop client
