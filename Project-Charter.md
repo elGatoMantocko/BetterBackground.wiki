@@ -8,7 +8,7 @@ My wallpaper on my desktop is boring and I am too lazy to go find a new one.
 
 1. Automate the processes of finding cool desktop backgrounds.
 2. Make the discovery process subscription based.
-3. (Tentative) Modern web app to enhance browsing process.
+3. Modern web app to enhance browsing process.
 4. (Tentative) Cross platform.
 
 ---
@@ -24,8 +24,6 @@ My wallpaper on my desktop is boring and I am too lazy to go find a new one.
 
 *On Windows*
 
-A. Desktop client that interacts with users background image/background directory
-
-B. Web app that allows channel browsing
-
-C. Server that syncs user accounts from the web app to the desktop client
+- Desktop client that interacts with users background image/background directory
+- Web app that allows channel browsing
+- Server that syncs user accounts from the web app to the desktop client (parse)
