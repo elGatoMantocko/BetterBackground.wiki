@@ -1,10 +1,10 @@
-# Problem Statement
+## Problem Statement
 
 My wallpaper on my desktop is boring and I am too lazy to go find a new one.
 
 ---
 
-# Objectives
+## Objectives
 
 1. Automate the processes of finding cool desktop backgrounds.
 2. Make the discovery process subscription based.
@@ -13,14 +13,14 @@ My wallpaper on my desktop is boring and I am too lazy to go find a new one.
 
 ---
 
-# Stakeholders
+## Stakeholders
 
 * Developers
 * Windows Users
 
 ---
 
-# Deliverables
+## Deliverables
 
 *On Windows*
 
