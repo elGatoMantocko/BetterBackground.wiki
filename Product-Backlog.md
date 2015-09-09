@@ -52,8 +52,16 @@ ID | Functional Requirements | Hours
 
 ## Non-functional Requirements
 
+ID | Non-functional Requirements
+--- | ---
+1 | Users should be able to create a buffer of images to load
+2 | Network activity should be virtually unnoticeable, as in it shouldn't slow down the network
+3 | When a user picks a channel, it should change the background within a reasonable amount of time. (5 seconds)
+
 ---
 
 ## Use cases
+
+
 
 ---
