@@ -29,7 +29,24 @@ ID | Functional Requirements | Hours
 1 | As a guest, I should be able to make an account | 1
 2 | As a user, I should be able to sign in to social accounts | 1
 3 | As a user, I should be able to download the desktop client | 4
-4 | A user should be able to create a BetterBackground channel | 6
+4 | A user should be able to create a BetterBackground channel using google image regex query | 8
+5 | As a user, I should be able to browse user created channels | 16
+6 | As a user, I should be able to browse my own channels | 8
+7 | As a user, I should be able to subscribe to a user created channel | 8
+8 | As a user, I should be able to unsubscribe from a channel | 4
+9 | As a user, I should be able to choose a channel to set as my background | 16
+10 | Users background should change according to what channel they select | 16
+11 | A user should be able to skip the current background displayed | 4
+12 | Users should be able to adjust frequency of background changing on the client app | 8
+13 | Users should be able to authenticate to their account from the client | 8
+14 | Images from the active channel should be synced to the client | 8
+15 | The background should respond to the users weather at their location | 16
+16 | Backgrounds are biased towards darker images at knight | 8
+17 | Simplify the form so users don't have to write google queries | 16
+18 | Users should be able to pause cycling of backgrounds | 8
+19 | Users should be able to open the web url of the image | 2
+20 | Users should be able to rate channels | 4
+21 | Users should be able to filter channels based on rating | 16
 
 ---
 
