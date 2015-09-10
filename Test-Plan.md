@@ -6,6 +6,7 @@
 
 ---
 
+--- | --- | ---
 A. | Choosing a channel 001 (Desktop Client) | Important
 B. | Click on selected channel from list
 C. | Channel is activated and added to background cycling
