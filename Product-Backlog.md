@@ -41,12 +41,14 @@ ID | Functional Requirements | Hours
 13 | Users should be able to authenticate to their account from the client | 8
 14 | Images from the active channel should be synced to the client | 8
 15 | The background should respond to the users weather at their location | 16
-16 | Backgrounds are biased towards darker images at knight | 8
+16 | Backgrounds are biased towards darker images at night | 8
 17 | Simplify the form so users don't have to write google queries | 16
 18 | Users should be able to pause cycling of backgrounds | 8
-19 | Users should be able to open the web url of the image | 2
-20 | Users should be able to rate channels | 4
-21 | Users should be able to filter channels based on rating | 16
+19 | Users should be able to unpause cycling of backgrounds | 2
+20 | Users should be able to open the web url of the image | 2
+21 | Users should be able to rate channels | 4
+22 | Users should be able to filter channels based on rating | 16
+23 | Users should be able to filter channels based on search keywords | 16
 
 ---
 
@@ -54,7 +56,7 @@ ID | Functional Requirements | Hours
 
 ID | Non-functional Requirements
 --- | ---
-1 | Users should be able to create a buffer of images to load
+1 | The desktop client should "cache" a series of images to allow for limited cycling even when offline
 2 | Network activity should be virtually unnoticeable, as in it shouldn't slow down the network
 3 | When a user picks a channel, it should change the background within a reasonable amount of time. (5 seconds)
 
@@ -62,6 +64,131 @@ ID | Non-functional Requirements
 
 ## Use cases
 
+**Case: Make an account with username and password (webapp)** | **System Responses**
+--- | ---
+1. User clicks on the "Login" button | 2. A dialog of login options appears
+3. User clicks "Create account" | 4. A form with username, password, and password confirmation appears in the dialog
+5. User fills in the fields and submits form | 6. The account is created and the user is logged in
 
+***
+
+**Case: Make an account/sign in with social account (webapp)** | **System Responses**
+--- | ---
+1. User clicks on the "Login" button | 2. A dialog of login options appears
+3. User clicks "Login with Facebook/Google" button | 4. User is redirected to input social account credentials
+5. User inputs social account credentials | 6. Redirects back to homepage with account created/user logged in
+
+***
+
+**Case: Download desktop client (webapp)** | **System Responses**
+--- | ---
+1. User clicks the "Downloads" link | 2. Web app displays list of downloads available (just one)
+3. User clicks "Download client" button | 4. Client is downloaded to user's machine
+
+***
+
+**Case: Create a channel (webapp)** | **System Responses**
+--- | ---
+1. User clicks the "Create channel" button from the homepage | 2. Display a text field for a Google image regex query
+3. User fills in the Google image query field and keywords for the channel and presses submit | 4. Redirect to channel detail page to display the newly created channel
+
+***
+
+**Case: Browse channels (webapp)** | **System Responses**
+--- | ---
+1. User navigates to the homepage | 2. Display the interface, including a grid of user-created channels to browse
+
+***
+
+**Case: Browse my channels (webapp)** | **System Responses**
+--- | ---
+1. User clicks on the "My Channels" button | 2. Display a grid of all channels the user has created and subscribed to
+
+***
+
+**Case: Subscribe to a channel (webapp)** | **System Responses**
+--- | ---
+1. User clicks on a channel from the homepage | 2. Display the channel details page for the clicked channel
+3. User clicks the "Subscribe" button | 4. Button changes to a green, "Subscribed" button and the channel is added to user's subscription list
+
+***
+
+**Case: Unsubscribe from a channel (webapp)** | **System Responses**
+--- | ---
+1. User clicks on a channel they are subscribed to | 2. Display the channel details page for the clicked channel
+3. User clicks the green, "Subscribed" button | 4. Button changes back to a grey, "Subscribe" button and the channel is removed from the user's subscription list
+
+***
+
+**Case: Rate a channel (webapp)** | **System Responses**
+--- | ---
+1. User clicks on a channel | 2. Display the channel details page for the clicked channel
+3. User clicks the "Star" button | 4. "Star" button toggles gold/grey and the rating is counted or revoked (this button toggles)
+
+***
+
+**Case: Sort channels by rating (webapp)** | **System Responses**
+--- | ---
+1. User clicks on the homepage | 2. Display grid of channels
+3. User clicks the sort dropdown | 4. Display list of sorting options
+5. User clicks the "Rating" option | 6. Channels are sorted by most stars in descending order
+
+***
+
+**Case: Filter channels using search keywords (webapp)** | **System Responses**
+--- | ---
+1. User clicks on the homepage | 2. Display grid of channels
+3. User fills in the "Search" box with keyword and submits query | 4. Only channels with keywords that match the user's search keywords are displayed
+
+***
+
+**Case: Choose a channel to set as background (desktop)** | **System Responses**
+--- | ---
+1. User clicks on the system tray icon | 2. Display desktop client
+3. User selects a channel from the list of subscribed channels | 4. The channel is highlighted
+5. User clicks the "Set" button | 6. The desktop background begins cycling the channel
+
+***
+
+**Case: Skip the current background (desktop)** | **System Responses**
+--- | ---
+1. User clicks on the system tray icon | 2. Display desktop client
+3. User clicks the "Skip" button | 4. Background cycles to the next image of the channel immediately
+
+***
+
+**Case: Skip the current background (desktop)** | **System Responses**
+--- | ---
+1. User clicks on the system tray icon | 2. Display desktop client
+3. User clicks on the frequency drop-down | 4. A list of frequencies is displayed (in minutes)
+5. User selects a frequency from the list | 6. Frequency is set to selected number and the currently elapsed time is adjusted accordingly
+
+***
+
+**Case: Authenticate account from client (desktop)** | **System Responses**
+--- | ---
+1. Guest clicks on the system tray icon | 2. Display desktop client login form
+3. User fills in username and password fields and submits form | 4. Client is logged in and the interface is displayed with the username in the corner
+
+***
+
+**Case: Pause background cycling (desktop)** | **System Responses**
+--- | ---
+1. User clicks on the system tray icon | 2. Display desktop client
+3. User clicks the "Pause" button | 4. The background cycling stops and the current background is displayed until unpaused
+
+***
+
+**Case: Unpause background cycling (desktop)** | **System Responses**
+--- | ---
+1. User clicks on the system tray icon | 2. Display desktop client
+3. (After user has already paused) User clicks on the "Unpause" button | 4. Background cycling begins again at where it left off before pausing
+
+***
+
+**Case: Open current background image web URL (desktop)** | **System Responses**
+--- | ---
+1. User clicks on the system tray icon | 2. Display desktop client
+3. User clicks the "Open current image source in browser" button | 4. Default web browser opens with the URL for the current desktop backgrounds image source
 
 ---
