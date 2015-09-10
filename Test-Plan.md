@@ -5,3 +5,8 @@
 3. Expected result telling the tester what the system should do in response to the instructions. 
 
 ---
+
+A. | Choosing a channel 001 (Desktop Client) | Important
+B. | Click on selected channel from list
+C. | Channel is activated and added to background cycling
+
