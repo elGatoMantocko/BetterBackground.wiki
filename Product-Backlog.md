@@ -75,7 +75,7 @@ ID | Non-functional Requirements
 3. User clicks "Create account" | 4. A form with username, password, and password confirmation appears in the dialog
 5. User fills in the fields and submits form | 6. The account is created and the user is logged in
 
-***
+---
 
 **Case: Make an account/sign in with social account (webapp)** | **System Responses**
 --- | ---
@@ -83,54 +83,54 @@ ID | Non-functional Requirements
 3. User clicks "Login with Facebook/Google" button | 4. User is redirected to input social account credentials
 5. User inputs social account credentials | 6. Redirects back to homepage with account created/user logged in
 
-***
+---
 
 **Case: Download desktop client (webapp)** | **System Responses**
 --- | ---
 1. User clicks the "Downloads" link | 2. Web app displays list of downloads available (just one)
 3. User clicks "Download client" button | 4. Client is downloaded to user's machine
 
-***
+---
 
 **Case: Create a channel (webapp)** | **System Responses**
 --- | ---
 1. User clicks the "Create channel" button from the homepage | 2. Display a text field for a Google image regex query
 3. User fills in the Google image query field and keywords for the channel and presses submit | 4. Redirect to channel detail page to display the newly created channel
 
-***
+---
 
 **Case: Browse channels (webapp)** | **System Responses**
 --- | ---
 1. User navigates to the homepage | 2. Display the interface, including a grid of user-created channels to browse
 
-***
+---
 
 **Case: Browse my channels (webapp)** | **System Responses**
 --- | ---
 1. User clicks on the "My Channels" button | 2. Display a grid of all channels the user has created and subscribed to
 
-***
+---
 
 **Case: Subscribe to a channel (webapp)** | **System Responses**
 --- | ---
 1. User clicks on a channel from the homepage | 2. Display the channel details page for the clicked channel
 3. User clicks the "Subscribe" button | 4. Button changes to a green, "Subscribed" button and the channel is added to user's subscription list
 
-***
+---
 
 **Case: Unsubscribe from a channel (webapp)** | **System Responses**
 --- | ---
 1. User clicks on a channel they are subscribed to | 2. Display the channel details page for the clicked channel
 3. User clicks the green, "Subscribed" button | 4. Button changes back to a grey, "Subscribe" button and the channel is removed from the user's subscription list
 
-***
+---
 
 **Case: Rate a channel (webapp)** | **System Responses**
 --- | ---
 1. User clicks on a channel | 2. Display the channel details page for the clicked channel
 3. User clicks the "Star" button | 4. "Star" button toggles gold/grey and the rating is counted or revoked (this button toggles)
 
-***
+---
 
 **Case: Sort channels by rating (webapp)** | **System Responses**
 --- | ---
@@ -138,14 +138,14 @@ ID | Non-functional Requirements
 3. User clicks the sort dropdown | 4. Display list of sorting options
 5. User clicks the "Rating" option | 6. Channels are sorted by most stars in descending order
 
-***
+---
 
 **Case: Filter channels using search keywords (webapp)** | **System Responses**
 --- | ---
 1. User clicks on the homepage | 2. Display grid of channels
 3. User fills in the "Search" box with keyword and submits query | 4. Only channels with keywords that match the user's search keywords are displayed
 
-***
+---
 
 **Case: Choose a channel to set as background (desktop)** | **System Responses**
 --- | ---
@@ -153,14 +153,14 @@ ID | Non-functional Requirements
 3. User selects a channel from the list of subscribed channels | 4. The channel is highlighted
 5. User clicks the "Set" button | 6. The desktop background begins cycling the channel
 
-***
+---
 
 **Case: Skip the current background (desktop)** | **System Responses**
 --- | ---
 1. User clicks on the system tray icon | 2. Display desktop client
 3. User clicks the "Skip" button | 4. Background cycles to the next image of the channel immediately
 
-***
+---
 
 **Case: Skip the current background (desktop)** | **System Responses**
 --- | ---
@@ -168,28 +168,28 @@ ID | Non-functional Requirements
 3. User clicks on the frequency drop-down | 4. A list of frequencies is displayed (in minutes)
 5. User selects a frequency from the list | 6. Frequency is set to selected number and the currently elapsed time is adjusted accordingly
 
-***
+---
 
 **Case: Authenticate account from client (desktop)** | **System Responses**
 --- | ---
 1. Guest clicks on the system tray icon | 2. Display desktop client login form
 3. User fills in username and password fields and submits form | 4. Client is logged in and the interface is displayed with the username in the corner
 
-***
+---
 
 **Case: Pause background cycling (desktop)** | **System Responses**
 --- | ---
 1. User clicks on the system tray icon | 2. Display desktop client
 3. User clicks the "Pause" button | 4. The background cycling stops and the current background is displayed until unpaused
 
-***
+---
 
 **Case: Unpause background cycling (desktop)** | **System Responses**
 --- | ---
 1. User clicks on the system tray icon | 2. Display desktop client
 3. (After user has already paused) User clicks on the "Unpause" button | 4. Background cycling begins again at where it left off before pausing
 
-***
+---
 
 **Case: Open current background image web URL (desktop)** | **System Responses**
 --- | ---
@@ -197,3 +197,32 @@ ID | Non-functional Requirements
 3. User clicks the "Open current image source in browser" button | 4. Default web browser opens with the URL for the current desktop backgrounds image source
 
 ---
+
+**Case: Favorite backgrounds (desktop)** | **System Responses**
+--- | ---
+1. User clicks on the system tray icon | 2. Display desktop client
+3. User clicks "favorite" button | 4. The background is added to users pool of favorites
+
+---
+
+**Case: Change to favorite background channel (webapp)** | **System Responses**
+--- | ---
+1. User navigates to his/her user profile | 2. User selects _favorites_ grid option.
+3. Users background will change to favorites channel | 
+
+---
+
+**Case: Users can subscribe to others favorites (webapp)** | **System Responses**
+--- | --- 
+1. A user navigates to the homepage | 2. Users type a search in textbox for channel.
+3. Channels appear relative to pattern searched | 4. User selects channel creator(username) button
+5. Page navigates to users profile | 6. User selects favorites channel
+
+---
+
+**Case: Select mulitple channels for queries (webapp)** | **System Responses**
+--- | ---
+1. User navigates to home page | 2. User selects multiple channels
+3. The channels will remain highlighted | 4. The user clicks "submit"
+5. The user's background channel will include images from each channel | 6. The images will change on a round robin basis
+
