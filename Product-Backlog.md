@@ -49,6 +49,10 @@ ID | Functional Requirements | Hours
 21 | Users should be able to rate channels | 4
 22 | Users should be able to filter channels based on rating | 16
 23 | Users should be able to filter channels based on search keywords | 16
+24 | As a user, I can favorite a background | 4
+25 | As a user, I can select a channel for all favorite backgrounds | 4
+26 | As a user, I can select multiple channels | 8
+27 | As a user, I can subscribe to other users favorites | 16
    |   | **198**
 
 ---
