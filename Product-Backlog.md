@@ -53,7 +53,7 @@ ID | Functional Requirements | Hours
 25 | As a user, I can select a channel for all favorite backgrounds | 4
 26 | As a user, I can select multiple channels | 8
 27 | As a user, I can subscribe to other users favorites | 16
-   |   | **198**
+   |   | **230**
 
 ---
 
