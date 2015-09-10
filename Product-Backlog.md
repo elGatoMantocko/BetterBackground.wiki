@@ -49,6 +49,7 @@ ID | Functional Requirements | Hours
 21 | Users should be able to rate channels | 4
 22 | Users should be able to filter channels based on rating | 16
 23 | Users should be able to filter channels based on search keywords | 16
+   |   | **198**
 
 ---
 
