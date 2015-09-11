@@ -27,3 +27,4 @@ Favorite backgrounds channel 002 (Desktop Client) | Open client from tray and cl
 Change Channel to multiple desktop channels 001 (Desktop Client) | User selects multiple channels test 1, 2, 3 ... n selections | Background switches on a round robin basis of the selected channels | Important
 Selects weather channel 001 (Desktop Client) | User selects weather channel | Client changes to weather cycling the backgrounds | Important
 Selects weather channel 002 (Desktop Client) | User selects weather channel, but there is no connection to the internet | Client displays dialog that the user needs the internet, remains on the same channel | Workaround
+User deselects weather channel | User selects weather check box, deselecting the channel | Client switches to last channel used before weather channel
