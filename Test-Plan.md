@@ -17,3 +17,5 @@ Pause background cycling 001 (Desktop Client) | Open client from tray and click 
 Pause background cycling 002 (Desktop Client) | Open paused client from tray and click "Unpause" button | Background begins cycling | Important
 Open current background image web URL 001 (Desktop Client) | Open client from tray and click "Open current image source in browser" button | Default web browser opens with the URL for the current desktop background image |  Workaround
 Favorite backgrounds 001 (Desktop Client) | Open client from tray and click "Favorite" button | The background is added to the user's pool of favorites | Important
+Change Channel to Favorite backgrounds channel 001 (Desktop Client) | Open client from tray and click "Favorites channel" | Background switches to a favorite background from the favorites channel | Important
+Change Channel to Favorite backgrounds channel 002 (Desktop Client) | Open client from tray and click "Favorites channel", but there are currently no favorite backgrounds | Background remains the same, on the same channel, and displays dialog error warning user of no favorite backgrounds  | Important
