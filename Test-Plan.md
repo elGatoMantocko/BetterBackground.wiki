@@ -19,7 +19,9 @@ Choosing a channel 001 (Desktop Client) | Open client from tray and click on sel
 Skip current background 001 (Desktop Client) | Open client from tray and click "Skip" button | Background cycles to next image of the channel immediately | Important
 Skip current background 002 (Desktop Client) | Open client from tray and select frequency from frequency drop-down | Background changes only after selected frequency has elapsed | Important
 Authenticate account 001 (Desktop Client) | Guest opens client from tray, fills out username and password fields, and submits the form | User is logged in and the interface is displayed | Critical
-Authenticate account 002 (Desktop Client) | Guest opens client from tray, fills out WRONG username and/or password fields, and submits the form. (This including empty submissions | User is given error message of wrong/incomplete field | Important
+Authenticate account 002 (Desktop Client) | Guest opens client from tray, fills out WRONG username and/or password fields, and submits the form. (This including empty submissions) | User is given error message of wrong/incomplete field | Important
+Authenticate account 003 (Desktop Client) | Guest opens client from tray, fills fields out past character limit.  | User is given error message of fields past character limit | Workaround
+Authenticate account 004 (Desktop Client) | Guest opens client from tray, unique or unidentifiable characters. I.E. Chinese characters, or unsupported characters such as ^,&,*, etc. | User is given error message of unsupported characters (We must test behavior of application as well for unanticipated data) | Workaround
 Pause background cycling 001 (Desktop Client) | Open client from tray and click "Pause" button | Background stops Cycling until unpaused | Important
 Pause background cycling 002 (Desktop Client) | Open paused client from tray and click "Unpause" button | Background begins cycling | Important
 Open current background image web URL 001 (Desktop Client) | Open client from tray and click "Open current image source in browser" button | Default web browser opens with the URL for the current desktop background image |  Workaround
