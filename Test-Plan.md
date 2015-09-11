@@ -23,3 +23,7 @@ Pause background cycling 001 (Desktop Client) | Open client from tray and click 
 Pause background cycling 002 (Desktop Client) | Open paused client from tray and click "Unpause" button | Background begins cycling | Important
 Open current background image web URL 001 (Desktop Client) | Open client from tray and click "Open current image source in browser" button | Default web browser opens with the URL for the current desktop background image |  Workaround
 Favorite backgrounds 001 (Desktop Client) | Open client from tray and click "Favorite" button | The background is added to the user's pool of favorites | Important
+Favorite backgrounds channel 002 (Desktop Client) | Open client from tray and click "Favorites channel", but there are currently no favorite backgrounds | Background remains the same, on the same channel, and displays dialog error warning user of no favorite backgrounds  | Important
+Change Channel to multiple desktop channels 001 (Desktop Client) | User selects multiple channels test 1, 2, 3 ... n selections | Background switches on a round robin basis of the selected channels | Important
+Selects weather channel 001 (Desktop Client) | User selects weather channel | Client changes to weather cycling the backgrounds | Important
+Selects weather channel 002 (Desktop Client) | User selects weather channel, but there is no connection to the internet | Client displays dialog that the user needs the internet, remains on the same channel | Workaround
