@@ -42,18 +42,17 @@ ID | Functional Requirements | Hours
 14 | Images from the active channel should be synced to the client | 8
 15 | The background should respond to the users weather at their location | 16
 16 | Backgrounds are biased towards darker images at night | 8
-17 | Simplify the form so users don't have to write google queries | 16
-18 | Users should be able to pause cycling of backgrounds | 8
-19 | Users should be able to unpause cycling of backgrounds | 2
-20 | Users should be able to open the web url of the image | 2
-21 | Users should be able to rate channels | 4
-22 | Users should be able to filter channels based on rating | 16
-23 | Users should be able to filter channels based on search keywords | 16
-24 | As a user, I can favorite a background | 4
-25 | As a user, I can select a channel for all favorite backgrounds | 4
-26 | As a user, I can select multiple channels | 8
-27 | As a user, I can subscribe to other users favorites | 16
-   |   | **230**
+17 | Users should be able to pause cycling of backgrounds | 8
+18 | Users should be able to unpause cycling of backgrounds | 2
+19 | Users should be able to open the web url of the image | 2
+20 | Users should be able to rate channels | 4
+21 | Users should be able to filter channels based on rating | 16
+22 | Users should be able to filter channels based on search keywords | 16
+23 | As a user, I can favorite a background | 32
+24 | As a user, I can select a channel for all favorite backgrounds | 4
+25 | As a user, I can select multiple channels | 8
+26 | As a user, I can subscribe to other users favorites | 16
+   |   | **258**
 
 ---
 
@@ -64,6 +63,7 @@ ID | Non-functional Requirements
 1 | The desktop client should "cache" a series of images to allow for limited cycling even when offline
 2 | Network activity should be virtually unnoticeable, as in it shouldn't slow down the network
 3 | When a user picks a channel, it should change the background within a reasonable amount of time. (5 seconds)
+4 | *tentative* Simplify the form so users don't have to write google queries
 
 ---
 
@@ -205,24 +205,40 @@ ID | Non-functional Requirements
 
 ---
 
-**Case: Change to favorite background channel (webapp)** | **System Responses**
+**Case: Change to favorite background channel (desktop)** | **System Responses**
 --- | ---
-1. User navigates to his/her user profile | 2. User selects _favorites_ grid option.
-3. Users background will change to favorites channel | 
+1. User clicks on system tray icon | 2. Display desktop client
+3. Users clicks on the 'favorites channel' | 4. The desktop will start displaying favorited background
 
 ---
 
 **Case: Users can subscribe to others favorites (webapp)** | **System Responses**
 --- | --- 
-1. A user navigates to the homepage | 2. Users type a search in textbox for channel.
-3. Channels appear relative to pattern searched | 4. User selects channel creator(username) button
-5. Page navigates to users profile | 6. User selects favorites channel
+1. A user navigates to the homepage | 2. Display grid of channels
+3. User searches for a channel | 4. Related channels are displayed
+5. User selects channels creator underneath the selection | 6. Other users profile is displayed
+7. User subscribes to favorites channel | 8. Other user's favorite channel is added to users channel
 
 ---
 
-**Case: Select mulitple channels for queries (webapp)** | **System Responses**
+**Case: Select mulitple channels for queries (desktop)** | **System Responses**
 --- | ---
-1. User navigates to home page | 2. User selects multiple channels
-3. The channels will remain highlighted | 4. The user clicks "submit"
-5. The user's background channel will include images from each channel | 6. The images will change on a round robin basis
+1. User clicks on system tray icon | 2. Display desktop client
+3. User selects multiple channels check boxes | 4. The channels will remain selected
+5. User clicks set button | 6. The backgrounds will change on a round robin basis
+
+--- 
+
+**Case: Selects weather channel (desktop)** | **System Responses**
+--- | ---
+1. User clicks on system tray icon | 2. Display desktop client
+3. User selects weather checkbox | 4. Client makes channels unselectable and changes background to weather cycle
+
+---
+
+**Case: Deselects weather channel (desktop)** | **System Responses**
+--- | ---
+1. User clicks on system tray icon | 2. Display desktop client
+3. User selects weather checkbox | 4. Client makes channels selectable and returns to previously selected channel(s)
+
 
