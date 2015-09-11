@@ -14,7 +14,6 @@ Browse MY channels 002 (Webapp) | Create a new account. Click on the "My Channel
 Channel subscription 001 (Webapp) | Navigate to homepage. Click on the first channel listed in the grid. Click on the "Subscribe" button. Open the desktop client. Login to client. | The newly subscribed channel should appear in the list of available channels on the desktop client | Critical
 Channel subscription 002 (Webapp) | Create a new account. Open the desktop client. Login to client. | There should be no channels listed in the available channels list | Critical
 Channel unsubscribe 001 (Webapp) | Subscribe to a channel as in test "Channel subscription 001". Open desktop client. Observe channel in available channels list. Return to webapp. Click "Unsubscribe" button. Open desktop client. | The previously subscribed channel should NOT be in the available channels list | Workaround
-
 Opening the client 001 (Desktop Client) | Click on client icon in system tray | Client opens on desktop | Critical
 Choosing a channel 001 (Desktop Client) | Open client from tray and click on selected channel from list | Channel is activated and added to background cycling | Important
 Skip current background 001 (Desktop Client) | Open client from tray and click "Skip" button | Background cycles to next image of the channel immediately | Important
