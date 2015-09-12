@@ -42,6 +42,6 @@ User deselects weather channel | User selects weather check box, deselecting the
 Selects channel 001 (Desktop Client) | User selects a channel | Client changes to cycling desired backgrounds from selected channel | Critical
 Authenticates account 001 (Desktop Client) | User inputs their correct log in information to connect to their account | The authentication is correct and they are able to connect | Important
 Authenticates account 002 (Desktop Client) | User inputs wrong log in information to connect to their account | The authentication is not correct and they are not able to connect | Important
-Rate Channels 001 (Desktop Client) | The user gives a channel their desired rating | The channel receives a rating from the client which affects its overall rating for all clients
-Filter Channels by rating 001 (Desktop Client) | The user selects the option from a drop down box to channels filter by rating descending | The channels are then properly displayed in the highest rating to lowest
-Filter Channels by rating 002 (Desktop Client) | The user selects the option from a drop down box to channels filter by rating ascending | The channels are then properly displayed in the lowest to highest
+Rate Channels 001 (Desktop Client) | The user gives a channel their desired rating | The channel receives a rating from the client which affects its overall rating for all clients | Important
+Filter Channels by Rating 001 (Desktop Client) | The user selects the option from a drop down box to channels filter by rating descending | The channels are then properly displayed in the highest rating to lowest |Important
+Filter Channels by Rating 002 (Desktop Client) | The user selects the option from a drop down box to channels filter by rating ascending | The channels are then properly displayed in the lowest to highest | Important
