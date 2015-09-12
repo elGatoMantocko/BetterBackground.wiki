@@ -39,3 +39,4 @@ Change Channel to multiple desktop channels 001 (Desktop Client) | User selects 
 Selects weather channel 001 (Desktop Client) | User selects weather channel | Client changes to weather cycling the backgrounds | Important
 Selects weather channel 002 (Desktop Client) | User selects weather channel, but there is no connection to the internet | Client displays dialog that the user needs the internet, remains on the same channel | Workaround
 User deselects weather channel | User selects weather check box, deselecting the channel | Client switches to last channel used before weather channel | Important
+Selects channel 001 (Desktop Client) | User selects a channel | Client changes to cycling desired backgrounds from selected channel | Critical
