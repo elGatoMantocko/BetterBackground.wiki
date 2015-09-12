@@ -8,6 +8,14 @@
 
 ID | Instructions | Expected Result | Severity
 --- | --- | --- | ---
+Account Creation 001 (Webapp) | Navigate to the web address and select Register | A new form is displayed with registration information | Critical
+Account Creation 002 (Webapp) | Guest fills out wrong info in the Registration Form including empty field(s) | Guest is given error message of wrong/incomplete field(s) | Important
+Account Creation 003 (Webapp) | Guest fills out info exceeding the character limit | Guest is given error message of wrong/incomplete field(s) | Important
+Signing into Account 001 (Webapp) | Guest signs into application using social accounts | Guest is met with permission page for the social account chosen | Trivial
+Downloading Desktop Client 001 (Webapp) | User presses the download button | The download is started and the user receives the file | Critical
+Creating a Channel 001 (Webapp) | User enters a regex search string for google to process images | The user sees his channel created on his homepage | Critical
+Creating a Channel 002 (Webapp) | User exceeds character limit in the regex search string | User is given character limit error | Important
+Creating a Channel 003 (Webapp) | User enters an invalid regex search string | User is met with an invalid string error | Important
 Browse channels 001 (Webapp) | Navigate to the homepage | A grid of channels is displayed | Important
 Browse MY channels 001 (Webapp) | Create a new account. Create 3 channels. Click on "My Channels" button. | The 3 created channels are listed on the page | Important
 Browse MY channels 002 (Webapp) | Create a new account. Click on the "My Channels" button. | There should be no channels listed on the page | Important
