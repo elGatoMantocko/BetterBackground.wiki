@@ -16,9 +16,10 @@ The wallpaper that I currently have on my personal computer has been my wallpape
 ## Stakeholders
 
 * Developers
-* Windows Users
-* Balmer's Peak Achievers
-* Tom Cruise
+* Computer Users
+* Purdue University
+* Project Testers
+* Professor Zhang and Yuying Wang
 
 ---
 
