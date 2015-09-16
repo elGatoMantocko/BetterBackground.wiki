@@ -1,6 +1,6 @@
 ## Problem Statement
 
-My wallpaper on my desktop is boring and I am too lazy to go find a new one.
+The wallpaper that I currently have on my personal computer has been my wallpaper for a long time and I want to get a different one because I find it bland now. I don't want to spend a lot of time hunting an appropriately themed and sized image to use and I want to have access to a large number of potential wallpapers of the same themes and dimensions. 
 
 ---
 
@@ -17,6 +17,8 @@ My wallpaper on my desktop is boring and I am too lazy to go find a new one.
 
 * Developers
 * Windows Users
+* Balmer's Peak Achievers
+* Tom Cruise
 
 ---
 
