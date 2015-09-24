@@ -16,3 +16,6 @@ ID | Design Defect | Solution | Severity
 --- | --- | --- | ---
 1 | The webapp should store the urls in the database (takes up space and urls could go stale) | Store the queries in the database rather than the urls. Then send the urls to the client | 2
 2 | The index page will resolve to the login page where users can login or register | Navigate the user the channel browsing page to help keep thier attention | 3
+3 | Cannot get the userId outside of a meteor method context | Set the creator field within the meteor server method | 1
+4 | The min length of the title of a channel is three characters | The min length should be set to one character | 3
+5 | Violating the solid principal. Repetative code in testing modules. | Put interactions and navigation code into one file that is referenced in the cucumber scenarios. | 2
