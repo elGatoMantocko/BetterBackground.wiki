@@ -2,6 +2,7 @@
 
 ID | Modules Interacting | Design Defect | Solution | Severity
 --- | --- | --- | --- | ---
-1 | GUI - Background Manager | User selected channels on the GUI are queued up, if channel selection occurs to quickly the queue may stall. | After a change in selected channels is done, we will wait set amount of time before registering newly selected channels | 3
-2 | GUI - API (Auth. Listener) |  | After a change in selected channels is done, we will wait set amount of time before registering newly selected channels | 1
+1 | GUI - Background Manager | User selects/toggles channels to quickly stalling the background manager. | After a change in selected channels is done, we will wait set amount of time before registering newly selected channels | 3
+2 | GUI - API (Auth. Listener) | Username and password is sent to server for validation, but a message is never received because of infinite loop or faulty connection.  | A timer is placed on a response. If it takes to long tell the user to send it again/double check input. | 2
 3 | GUI - Background Manager | User selects new channel, but old channels that are still cached continue to display | The cached images will be removed immediately after the new channel is selected | 1
+4 | Background Manager - API | API sends hyperlinks to images for the selected channel, but some images return 404 | Made checks to ensure that images passed in return 200 when retrieved | 2
