@@ -16,6 +16,15 @@ ID | Inefficient/Bad code | Solution | Severity
 2 | When creating an account using the UserHandler class there is a call made through the ddp client to perform the 'userCreate' operation and we don't know whether it succeeds or fails from the Desktop Client. | The solution is to have a callback, of which, allows us to determine whether the operation was successful. | 2
 3 | When logging into an existing account using the UserHandler class there is a call being made through the ddp client to perform the 'login' operation and we don't know whether it succeeds or fails from the Desktop Client. | The solution is to have a callback to determine whether or not the operation was successful on the meteor side. | 2
 4 | When checking for unsupported chars a separate line of code was used to check each unsupported char. This made it difficult to add new unsupported chars to our list and clutter in reading the code, it was also inefficient. | A char[] array was added that holds all unsupported chars. A loop was added to check the username/password for all of these chars. | 3
+
+## Design Inspection Defects
+
+ID | Module - Test| Input | Output
+--- | --- | --- | --- 
+1 | DDP Client - Ping | Perform ping with ddp client using "ping1" as the id | Expect the returned ping id to be "ping1"
+2 | DDP Client - Close Connection Callback Handler | Close connection with ddp client using reason "test" | Expect the callback handler to return reason "test" and closed from remote to be true
+3 | DDP Client - Close Connection | Connect with meteor and check state to ensure connected then perform a disconnect | Expect state to be closed
+4 | DDP Client - Reconnect | Repeated connect and disconnect from meteor | Ensure that the state of the ddp client reflects the current status (connected/closed)
 ---
 
 ### Meteor App
