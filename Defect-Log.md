@@ -21,3 +21,4 @@ ID | Defect | Solution | Severity
 4 | The min length of the title of a channel is three characters | The min length should be set to one character | 3
 5 | Violating the solid principal. Repetative code in testing modules. | Put interactions and navigation code into one file that is referenced in the cucumber scenarios. | 2
 6 | Login functionality is unnecessarily on its own route/page | Put login buttons into a dropdown from the navigation bar | 3
+7 | Testing that channels are listed on the page is not waiting for the elements to first be visible | *Conditionally* wait for channels to be visible if the expected count is greater than 0 | 1
