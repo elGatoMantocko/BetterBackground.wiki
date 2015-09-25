@@ -9,6 +9,11 @@ ID | Modules Interacting | Defect | Solution | Severity
 5 | Background Manager - Meteor Web App | Background manager attempts to retrieve an image that returns a 404, the Web app continues to send the non-working link to the desktop client | Update Meteor links when bad URL is attempted on the Desktop side | 3
 6 | GUI - Background Manager | The desktop client should handle when no channels are currently selected | Set a default background or use one of the original ones when the app was first started | 2
 
+## Code Inspection Defects
+ID | Defect | Solution | Severity
+--- | --- | --- | ---
+1 | Username and passwords cannot have spaces in them. In order to check this a regex expression was used (string.replaceAll("\\s+", "")) to remove all of the spaces. The size before and after was then checked. Before this process was done we did not check the length of the strings, so they could be 0 initially. | The solution to this defect was to add an if statement checking the length of password and username before doing any other validation. | 3
+
 ---
 
 ### Meteor App
