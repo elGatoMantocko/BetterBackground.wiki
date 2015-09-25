@@ -25,8 +25,8 @@ ID | Module - Test| Input | Output | Severity
 2 | DDP Client - Close Connection Callback Handler | Close connection with ddp client using reason "test" | Expect the callback handler to return reason "test" and closed from remote to be true | 1
 3 | DDP Client - Close Connection | Connect with meteor using the ddp client and check state to ensure connected then perform a disconnect | Ensure that the state of the ddp client is closed | 1
 4 | DDP Client - Open Connection | Connect with meteor using the ddp client | Ensure that the state of the ddp client is connected | 1
-4 | Desktop Client - Window Creation | Application is run. Test is run just after the initial startup. | Ensure that the window was actually created with its components. Ensure it can dispose properly - it should not be able to be displayable after. | 1
-4 | Desktop Client - Username/Password Validation | Username/Password fields of the user. No spaces, special characters...etc. are allowed. | Validation (true/false) of username/password. | 2
+5 | Desktop Client - Window Creation | Application is run. Test is run just after the initial startup. | Ensure that the window was actually created with its components. Ensure it can dispose properly - it should not be able to be displayable after. | 1
+6 | Desktop Client - Username/Password Validation | Username/Password fields of the user. No spaces, special characters...etc. are allowed. | Validation (true/false) of username/password. | 2
 ---
 
 ### Meteor App
