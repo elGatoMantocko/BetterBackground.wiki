@@ -13,6 +13,8 @@ ID | Modules Interacting | Defect | Solution | Severity
 ID | Defect | Solution | Severity
 --- | --- | --- | ---
 1 | Username and passwords cannot have spaces in them. In order to check this a regex expression was used (string.replaceAll("\\s+", "")) to remove all of the spaces. The size before and after was then checked. Before this process was done we did not check the length of the strings, so they could be 0 initially. | The solution to this defect was to add an if statement checking the length of password and username before doing any other validation. | 3
+2 | When creating an account using the UserHandler class there is a call made through the ddp client to perform the 'userCreate' operation and we don't know whether it succeeds or fails from the Desktop Client. | The solution is to have a callback, of which, allows us to determine whether the operation was successful. | 2
+3 | When logging into an existing account using the UserHandler class there is a call being made through the ddp client to perform the 'login' operation and we don't know whether it succeeds or fails from the Desktop Client. | The solution is to have a callback to determine whether or not the operation was successful on the meteor side. | 2
 
 ---
 
