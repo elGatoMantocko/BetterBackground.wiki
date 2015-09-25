@@ -1,6 +1,6 @@
 ## Design Inspection Defects
 
-ID | Modules Interacting | Design Defect | Solution | Severity
+ID | Modules Interacting | Defect | Solution | Severity
 --- | --- | --- | --- | ---
 1 | GUI - Background Manager | User selects/toggles channels to quickly stalling the background manager. | After a change in selected channels is done, we will wait set amount of time before registering newly selected channels | 3
 2 | GUI - API (Auth. Listener) | Username and password is sent to server for validation, but a message is never received because of infinite loop or faulty connection.  | A timer is placed on a response. If it takes to long tell the user to send it again/double check input. | 2
@@ -13,7 +13,7 @@ ID | Modules Interacting | Design Defect | Solution | Severity
 
 ### Meteor App
 
-ID | Design Defect | Solution | Severity
+ID | Defect | Solution | Severity
 --- | --- | --- | ---
 1 | The webapp should store the urls in the database (takes up space and urls could go stale) | Store the queries in the database rather than the urls. Then send the urls to the client | 2
 2 | The index page will resolve to the login page where users can login or register | Navigate the user the channel browsing page to help keep thier attention | 3
