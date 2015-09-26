@@ -29,7 +29,7 @@ ID | Module - Test| Input | Output | Severity
 4 | DDP Client - Open Connection | Connect with meteor using the ddp client | Ensure that the state of the ddp client is connected | 1
 5 | Desktop Client - Window Creation | Application is run. Test is run just after the initial startup. | Ensure that the window was actually created with its components. Ensure it can dispose properly - it should not be able to be displayable after. | 1
 6 | Desktop Client - Username/Password Validation | Username/Password fields of the user. No spaces, special characters...etc. are allowed. | Validation (true/false) of username/password. | 2
-7 | Background Manager - Invalid URL to Invalid URL | An invalid URL is passed to the image downloader | Ensure that the Image Downloader returns a proper response to tell the Background Manager it was an invalid URL | 1
+7 | Background Manager - Invalid URL to Image Downloader | An invalid URL is passed to the image downloader | Ensure that the Image Downloader returns a proper response to tell the Background Manager it was an invalid URL | 1
 8 | Background Manager - Change Wallpaper | A valid path is given to the changeWallpaper method | The wallpaper on the desktop is changed | 1
 ---
 
