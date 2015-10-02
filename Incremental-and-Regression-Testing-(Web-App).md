@@ -12,11 +12,21 @@ Defect # | Description | Severity | How To Correct
 2 | The Channel method "getLatest" is unsorted | 3 | Return a *sorted* list in descending order by creation date
 
 ## Module: Methods
-### Incremental Testing
-Defect # | Description | Severity | How To Correct
---- | --- | --- | --- 
 
 ### Regression Testing
 Defect # | Description | Severity | How To Correct
 --- | --- | --- | --- 
 1 | The "creator" field of the Channel is being set to null when the user is not logged in | 2 | Throw an error if the user is not logged in before attempting to save
+
+## Module: User
+### Incremental Testing
+Defect # | Description | Severity | How To Correct
+--- | --- | --- | --- 
+1 | The "subscribeTo" method is failing to add the Channel ID to the User's subscription list | 1 | Fix the method
+2 | The User's profile is undefined on creation | 1 | On User creation, make sure to instantiate the profile too.
+
+### Regression Testing
+Defect # | Description | Severity | How To Correct
+--- | --- | --- | --- 
+1 | The "subscribeTo" method should not allow a User to subscribe to the same Channel more than once | 3 | Throw an error if the User is already subscribed to the passed in Channel
+2 | The "unsubscribeFrom" method should not fail if the passed Channel does not exist in the subscriptions list | 3 | First check that the user is actually subscribed to the passed Channel. If not, return.
