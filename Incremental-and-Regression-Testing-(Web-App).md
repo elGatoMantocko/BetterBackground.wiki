@@ -29,3 +29,14 @@ Defect # | Description | Severity | How To Correct
 --- | --- | --- | --- 
 1 | The "subscribeTo" method should not allow a User to subscribe to the same Channel more than once | 3 | Throw an error if the User is already subscribed to the passed in Channel
 2 | The "unsubscribeFrom" method should not fail if the passed Channel does not exist in the subscriptions list | 3 | First check that the user is actually subscribed to the passed Channel. If not, return.
+
+## Module: ImageFetcher
+#### Incremental Testing
+Defect # | Description | Severity | How To Correct
+--- | --- | --- | --- 
+1 | The "getUrls" method is failing to return urls | 1 | Fix the method
+
+#### Regression Testing
+Defect # | Description | Severity | How To Correct
+--- | --- | --- | --- 
+1 | The "getUrls" method throws an error due to connectivity | 3 | Display a connectivity error to the client
