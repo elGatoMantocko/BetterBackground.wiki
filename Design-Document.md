@@ -33,5 +33,7 @@
 
 ## Webapp
 
+- security fix to user profile
+- User.me() method fix
 - subscribe
 - unsubscribe
