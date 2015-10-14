@@ -27,3 +27,11 @@
 - Login and registration page
 	* Social services
 - New Channel - Elliott
+
+
+# Sprint 2 Design
+
+## Webapp
+
+- subscribe
+- unsubscribe
