@@ -14,3 +14,7 @@ ID | Defect | Solution | Severity
 8 | Subscription calls on the home page are interfering with publication unit tests | Create a blank debug-only route that publication tests can navigate to as a sandbox to test in | 2
 9 | The ImageFetcher module is not being correctly run as a synchronous function | Use the Meteor.wrapAsync function to force the Google search call to run synchronously on the server | 1
 10 | The Travis continuous integration server is failing unexpectedly | Switch to using CircleCI as our continuous integration solution | 2
+11 | The subscribe button list is too complicated | just set the buttons to be a toggle | 3
+12 | The styles didn't allow a 'collapsible' navbar for a more reactive client | added navbar-collapse style to navbar | 2
+13 | The client would try to get the users subscriptions even if they weren't logged in | if the user isn't logged in, then don't get the users subscriptions | 2
+
