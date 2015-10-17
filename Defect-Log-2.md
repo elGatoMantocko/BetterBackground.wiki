@@ -18,4 +18,5 @@ ID | Defect | Solution | Severity
 12 | The styles didn't allow a 'collapsible' navbar for a more reactive client | added navbar-collapse style to navbar | 2
 13 | The client would try to get the users subscriptions even if they weren't logged in | if the user isn't logged in, then don't get the users subscriptions | 2
 14 | The cucumber tests were failing strangely | Make sure to call meteor methods async correctly | 1
+15 | There was an issue in calling set on an Astronomy class | contact the developer and have him fix the issue in his code | 1
 
