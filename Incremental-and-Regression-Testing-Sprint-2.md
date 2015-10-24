@@ -17,6 +17,7 @@ Defect # | Description | Severity | How To Correct
 --- | --- | --- | --- 
 1 | There should be a method on the server for subscribing to a channel for the client to call | 1 | Define a server method for subscribing to channels
 2 | There should be a method on the server for unsubscribing from a channel for the client to call | 1 | Define a server method for unsubscribing from channels
+3 | The getUrls method hits google too many times | 1 | Scale it back to only return one page (4 results)
 
 #### Regression Testing
 Defect # | Description | Severity | How To Correct
@@ -33,10 +34,13 @@ Defect # | Description | Severity | How To Correct
 --- | --- | --- | --- 
 1 | Clicking the subscribe button should subscribe me to a channel | 1 | Call '/channels/subscribe' upon clicking subscribe
 2 | Clicking the unsubscribe button should unsubscribe me from a channel | 1 | Call '/channels/unsubscribe' upon clicking unsubscribe
+3 | The channel page should display 4 images as a preview to it | 2 | Call '/channels/getUrls' after the template has been created/rendered
 
 #### Regression Testing
 Defect # | Description | Severity | How To Correct
 --- | --- | --- | --- 
+1 | When channels have been created I should see the latest on the homepage | 1 | Display channels on the home page
+2 | Users should be able to interact with (navigate to) channels on the homepage | 1 | If a user clicks a channel navigate them to the channel page
 
 ## Module: ImageFetcher
 #### Incremental Testing
