@@ -46,7 +46,11 @@ Defect # | Description | Severity | How To Correct
 #### Incremental Testing
 Defect # | Description | Severity | How To Correct
 --- | --- | --- | --- 
+1 | The Meteor method call needs to be asynchronous for it to exist on the client | 1 | Add a ReactiveVar to the getUrls call so that the returned urls can be used
+2 | ImageFetcher returning null on first encounter | 2 | Catch the null value by surrounding the call in an if statement
 
 #### Regression Testing
 Defect # | Description | Severity | How To Correct
 --- | --- | --- | --- 
+1 | The GoogleImageSearcher fails to retrieve images if a quota is exceeded | 1 | Change the Searcher to only return 4 images to cut down on querying
+2 | Content security policy doesn't allow images to be displayed via urls outside the domain | 3 | Add an exception to the browser policy to allow the urls
