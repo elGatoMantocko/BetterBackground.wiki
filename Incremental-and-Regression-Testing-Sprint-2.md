@@ -27,6 +27,15 @@ Defect # | Description | Severity | How To Correct
 4 | The unsubscribe server method should throw if the requested channel does not exist | 3 | Check for the channel's existence and possibly throw an error
 5 | The getUrls method can not be called by the desktop client, because it requires a Channel object that is not available in Java | 1 | Modify the API so that getUrls takes in a channel *ID* as an argument (a string)
 
+## Module: Templates & Routes
+#### Incremental Testing
+Defect # | Description | Severity | How To Correct
+--- | --- | --- | --- 
+
+#### Regression Testing
+Defect # | Description | Severity | How To Correct
+--- | --- | --- | --- 
+
 ## Module: ImageFetcher
 #### Incremental Testing
 Defect # | Description | Severity | How To Correct
