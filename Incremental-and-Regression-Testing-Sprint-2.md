@@ -31,6 +31,8 @@ Defect # | Description | Severity | How To Correct
 #### Incremental Testing
 Defect # | Description | Severity | How To Correct
 --- | --- | --- | --- 
+1 | Clicking the subscribe button should subscribe me to a channel | 1 | Call '/channels/subscribe' upon clicking subscribe
+2 | Clicking the unsubscribe button should unsubscribe me from a channel | 1 | Call '/channels/unsubscribe' upon clicking unsubscribe
 
 #### Regression Testing
 Defect # | Description | Severity | How To Correct
