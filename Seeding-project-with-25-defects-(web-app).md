@@ -2,3 +2,7 @@
 
 Defect # | Defect | Output before seeding | Output after seeding | Suggested correction | Black / White box testing | Severity
 --- | ------- | ---------- | ---------- | ---------- | ---- | ---
+1 | Channel title field can be submitted while empty | Error message stating "The title field is required" after submitting | Redirect to the channel's page with an empty title field | Restore validation checks to the Channel's title field before saving | Black | 2
+2 | Channel query field can be submitted while empty | Error message stating "The query field is required" after submitting | Redirect to the channel's page with an empty query field | Restore validation checks to the Channel's query field before saving | Black | 1
+3 | User's profile is completely writable, opening a security vulnerability from the client | "Unauthorized" exception thrown upon any writing attempts to the profile | No output. The write succeeds and the profile is (possibly maliciously) updated | Disable all writes to the user's profile field | White | 1
+4 | The Astronomy package contains a bug that causes unsubscribing from Channels to break | Upon clicking the "unsubscribe" button, the button toggles back to a "subscribe" button | Upon clicking the "unsubscribe" button, nothing happens | Update the Astro package that contains the bug fix | Black | 1
