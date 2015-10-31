@@ -9,4 +9,5 @@ Defect # | Defect | Output before seeding | Output after seeding | Suggested cor
 5 | The preview isn't showing urls | Upon going to the channel page, the preview shows images | Upon going to the channel page it shows no images | Change the display policy for the browser | Black | 3
 6 | cant call getUrls | Returns 4 image urls that are related to the channel query | No output the desktop client cant gain access to the astronomy class | Take channel ID | Black | 2
 7 | clicking subscribe/unsubscribe does in inverse expected behavior | User.me().getSubscriptions() shows the correct subscriptions | User.me().getSubscriptions() returns the incorrect subbed channels | White | 2
+8 | the channel page displays no info about the channel | A panel with the channel title, query, and preview images | nothing | subscribe to the 'oneChannel' collection | Black | 2
 
