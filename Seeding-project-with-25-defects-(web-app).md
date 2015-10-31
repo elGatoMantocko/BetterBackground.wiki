@@ -11,5 +11,7 @@ Defect # | Defect | Output before seeding | Output after seeding | Suggested cor
 7 | clicking subscribe/unsubscribe doesnt do anything | User.me().getSubscriptions() shows the correct subscriptions | User.me().getSubscriptions() returns the incorrect subbed channels | add template event helpers to call meteor subscribe/unsubscribe methods | White | 2
 8 | the channel page displays no info about the channel | A panel with the channel title, query, and preview images | nothing | subscribe to the 'oneChannel' collection | Black | 2
 9 | users can subscribe and unsubscribe while logged out | 'unauthorized' error | User.me() is undefined error | check that the user is logged in before subscribing | White | 1
-10 | User's profile shows the wrong name | The correct name should be shown | An incorrect name is shown | Black | 3
+10 | The URLs received from the getURLs call are incorrectly formatted for delivery to the client | The urls should be a JSON list of strings | They're coming back as an Astronomy Channel Class | Change the method to return the channel data instead of the channel itself | White | 1
+11 | The front page isn't displaying all the channels | There should be a list of all the created channels on the front page | The list of channels are only the ones the user created | Change the call to the mongo database to include all channels not just the ones the user created | Black | 2
+12 | The user isn't automatically subscribed to a channel when they create it | The user should be subscribed to a channel when it's created to allow for usability | The user is shown they aren't subscribed to the channel | Automatically put the channel into the subscribed list of the user | Black | 3
 
