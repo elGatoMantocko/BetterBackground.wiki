@@ -10,4 +10,5 @@ Defect # | Defect | Output before seeding | Output after seeding | Suggested cor
 6 | cant call getUrls | Returns 4 image urls that are related to the channel query | No output the desktop client cant gain access to the astronomy class | Take channel ID | Black | 2
 7 | clicking subscribe/unsubscribe doesnt do anything | User.me().getSubscriptions() shows the correct subscriptions | User.me().getSubscriptions() returns the incorrect subbed channels | White | 2
 8 | the channel page displays no info about the channel | A panel with the channel title, query, and preview images | nothing | subscribe to the 'oneChannel' collection | Black | 2
+9 | users can subscribe and unsubscribe while logged out | 'unauthorized' error | User.me() is undefined error | White | 1
 
