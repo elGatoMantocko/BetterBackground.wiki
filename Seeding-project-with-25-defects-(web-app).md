@@ -7,3 +7,5 @@ Defect # | Defect | Output before seeding | Output after seeding | Suggested cor
 3 | User's profile is completely writable, opening a security vulnerability from the client | "Unauthorized" exception thrown upon any writing attempts to the profile | No output. The write succeeds and the profile is (possibly maliciously) updated | Disable all writes to the user's profile field | White | 1
 4 | The Astronomy package contains a bug that causes unsubscribing from Channels to break | Upon clicking the "unsubscribe" button, the button toggles back to a "subscribe" button | Upon clicking the "unsubscribe" button, nothing happens | Update the Astro package that contains the bug fix | Black | 1
 5 | The preview isn't showing urls | Upon going to the channel page, the preview shows images | Upon going to the channel page it shows no images | Change the display policy for the browser | Black | 3
+6 | cant call getUrls | Returns 4 image urls that are related to the channel query | No output the desktop client cant gain access to the astronomy class | Take channel ID | Black | 2
+
