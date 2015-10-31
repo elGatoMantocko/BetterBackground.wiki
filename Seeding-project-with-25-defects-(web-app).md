@@ -11,4 +11,4 @@ Defect # | Defect | Output before seeding | Output after seeding | Suggested cor
 7 | clicking subscribe/unsubscribe doesnt do anything | User.me().getSubscriptions() shows the correct subscriptions | User.me().getSubscriptions() returns the incorrect subbed channels | White | 2
 8 | the channel page displays no info about the channel | A panel with the channel title, query, and preview images | nothing | subscribe to the 'oneChannel' collection | Black | 2
 9 | users can subscribe and unsubscribe while logged out | 'unauthorized' error | User.me() is undefined error | White | 1
-
+10 | User's profile shows the wrong name | The correct name should be shown | An incorrect name is shown | Black | 3
