@@ -37,7 +37,7 @@ ID | Functional Requirements | Hours
 9 | As a user, I should be able to choose a channel to set as my background | 16
 10 | Users background should change according to what channel they select | 16
 11 | A user should be able to skip the current background displayed | 4
-12 | Users should be able to adjust frequency of background changing on the client app | 8
+12 | Wallpapers should be displayed in a timely manner that doesn't fluctuate | 8
 13 | Users should be able to authenticate to their account from the client | 8
 14 | Images from the active channel should be synced to the client | 8
 15 | The background should respond to the users weather at their location | 16
@@ -240,5 +240,4 @@ ID | Non-functional Requirements
 --- | ---
 1. User clicks on system tray icon | 2. Display desktop client
 3. User selects weather checkbox | 4. Client makes channels selectable and returns to previously selected channel(s)
-
 
