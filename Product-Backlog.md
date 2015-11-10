@@ -24,35 +24,26 @@ Will be written in Java to allow portability (Windows, Mac OS, Linux/Unix) and w
 
 ## Functional Requirements
 
-ID | Functional Requirements | Hours
+ID | Functional Requirements | Approximate Hours
 --- | --- | ---
 1 | As a guest, I should be able to make an account | 1
-2 | As a user, I should be able to sign in to social accounts | 1
-3 | As a user, I should be able to download the desktop client | 4
-4 | A user should be able to create a BetterBackground channel using google image regex query | 8
-5 | As a user, I should be able to browse user created channels | 16
-6 | As a user, I should be able to browse my own channels | 8
-7 | As a user, I should be able to subscribe to a user created channel | 8
-8 | As a user, I should be able to find an image in that has been cycled and save it to another directory | 4
-9 | As a user, I should be able to choose a channel to set as my background | 16
+2 | As a user, I should be able to download the desktop client | 4
+3 | A user should be able to create a BetterBackground channel using google image query | 8
+4 | As a user, I should be able to browse user created channels | 16
+5 | As a user, I should be able to browse my own channels | 8
+6 | As a user, I should be able to subscribe to a user created channel | 8
+7 | As a user, I should be able to find an image in that has been cycled and save it to another directory | 4
+8 | As a user, I should be able to choose a channel to set as my background | 16
 10 | Users background should change according to what channel they select | 16
 11 | The client should skip URLs which take too long to respond. | 4
 12 | Wallpapers should be displayed in a timely manner that doesn't fluctuate | 8
 13 | Users should be able to authenticate to their account from the client | 8
 14 | Images from the active channel should be synced to the client | 8
-15 | The background should respond to the users weather at their location | 16
-16 | The client should catch file types that cause the background to change to black except in cases where that background is actually the right file type. | 8
-17 | Users should be able to pause cycling of backgrounds | 8
-18 | Users should be able to unpause cycling of backgrounds | 2
-19 | Users should be able to open the web url of the image | 2
-20 | Users should be able to rate channels | 4
-21 | Users should be able to filter channels based on rating | 16
-22 | Users should be able to filter channels based on search keywords | 16
-23 | As a user, I can favorite a background | 32
-24 | As a user, I can select a channel for all favorite backgrounds | 4
-25 | As a user, I can select multiple channels | 8
-26 | As a user, I can subscribe to other users favorites | 16
-   |   | **258**
+15 | The client should catch file types that cause the background to change to black except in cases where that background is actually the right file type. | 8
+16 | Users should be able to pause cycling of backgrounds | 8
+17 | Users should be able to unpause cycling of backgrounds | 2
+18 | Users should be able to open the web url of the image | 2
+19 | As a user, I can select multiple channels | 8
 
 ---
 
@@ -64,6 +55,21 @@ ID | Non-functional Requirements
 2 | Network activity should be virtually unnoticeable, as in it shouldn't slow down the network
 3 | When a user picks a channel, it should change the background within a reasonable amount of time. (5 seconds)
 4 | *tentative* Simplify the form so users don't have to write google queries
+
+---
+
+## Roadmap
+
+ID | Functional Requirements | Approximate Hours
+--- | --- | ---
+1 | As a user, I should be able to sign in to social accounts | 1
+2 | The background should respond to the users weather at their location | 16
+3 | Users should be able to rate channels | 4
+4 | Users should be able to filter channels based on rating | 16
+5 | Users should be able to filter channels based on search keywords | 16
+6 | As a user, I can favorite a background | 32
+7 | As a user, I can select a channel for all favorite backgrounds | 4
+8 | As a user, I can subscribe to other users favorites | 16
 
 ---
 
