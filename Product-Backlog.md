@@ -40,10 +40,9 @@ ID | Functional Requirements | Approximate Hours
 13 | Users should be able to authenticate to their account from the client | 8
 14 | Images from the active channel should be synced to the client | 8
 15 | The client should catch file types that cause the background to change to black except in cases where that background is actually the right file type. | 8
-16 | Users should be able to pause cycling of backgrounds | 8
-17 | Users should be able to unpause cycling of backgrounds | 2
-18 | Users should be able to open the web url of the image | 2
-19 | As a user, I can select multiple channels | 8
+16 | The backgrounds should stop cycling if the user closes the desktop client | 2
+17 | Users should be able to preview the images of a channel before they subscribe to it | 2
+18 | As a user, I can select multiple channels | 8
 
 ---
 
