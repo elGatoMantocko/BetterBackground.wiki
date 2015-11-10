@@ -32,16 +32,16 @@ ID | Functional Requirements | Approximate Hours
 4 | As a user, I should be able to browse user created channels | 16
 5 | As a user, I should be able to browse my own channels | 8
 6 | As a user, I should be able to subscribe to a user created channel | 8
-8 | As a user, I should be able to choose a channel to set as my background | 16
-9 | Users background should change according to what channel they select | 16
-10 | The client should skip URLs which take too long to respond. | 4
-11 | Wallpapers should be displayed in a timely manner that doesn't fluctuate | 8
-12 | Users should be able to authenticate to their account from the client | 8
-13 | Images from the active channel should be synced to the client | 8
-14 | The client should catch file types that cause the background to change to black except in cases where that background is actually the right file type. | 8
-15 | The backgrounds should stop cycling if the user closes the desktop client | 2
-16 | Users should be able to preview the images of a channel before they subscribe to it | 2
-17 | As a user, I can select multiple channels | 8
+7 | As a user, I should be able to choose a channel to set as my background | 16
+8 | Users background should change according to what channel they select | 16
+9 | The client should skip URLs which take too long to respond. | 4
+10 | Wallpapers should be displayed in a timely manner that doesn't fluctuate | 8
+11 | Users should be able to authenticate to their account from the client | 8
+12 | Images from the active channel should be synced to the client | 8
+13 | The client should catch file types that cause the background to change to black except in cases where that background is actually the right file type. | 8
+14 | The backgrounds should stop cycling if the user closes the desktop client | 2
+15 | Users should be able to preview the images of a channel before they subscribe to it | 2
+16 | As a user, I can select multiple channels | 8
 
 ---
 
