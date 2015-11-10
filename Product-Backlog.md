@@ -33,7 +33,7 @@ ID | Functional Requirements | Hours
 5 | As a user, I should be able to browse user created channels | 16
 6 | As a user, I should be able to browse my own channels | 8
 7 | As a user, I should be able to subscribe to a user created channel | 8
-8 | As a user, I should be able to unsubscribe from a channel | 4
+8 | As a user, I should be able to find an image in that has been cycled and save it to another directory | 4
 9 | As a user, I should be able to choose a channel to set as my background | 16
 10 | Users background should change according to what channel they select | 16
 11 | A user should be able to skip the current background displayed | 4
