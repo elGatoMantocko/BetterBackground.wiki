@@ -32,17 +32,16 @@ ID | Functional Requirements | Approximate Hours
 4 | As a user, I should be able to browse user created channels | 16
 5 | As a user, I should be able to browse my own channels | 8
 6 | As a user, I should be able to subscribe to a user created channel | 8
-7 | As a user, I should be able to find an image in that has been cycled and save it to another directory | 4
 8 | As a user, I should be able to choose a channel to set as my background | 16
-10 | Users background should change according to what channel they select | 16
-11 | The client should skip URLs which take too long to respond. | 4
-12 | Wallpapers should be displayed in a timely manner that doesn't fluctuate | 8
-13 | Users should be able to authenticate to their account from the client | 8
-14 | Images from the active channel should be synced to the client | 8
-15 | The client should catch file types that cause the background to change to black except in cases where that background is actually the right file type. | 8
-16 | The backgrounds should stop cycling if the user closes the desktop client | 2
-17 | Users should be able to preview the images of a channel before they subscribe to it | 2
-18 | As a user, I can select multiple channels | 8
+9 | Users background should change according to what channel they select | 16
+10 | The client should skip URLs which take too long to respond. | 4
+11 | Wallpapers should be displayed in a timely manner that doesn't fluctuate | 8
+12 | Users should be able to authenticate to their account from the client | 8
+13 | Images from the active channel should be synced to the client | 8
+14 | The client should catch file types that cause the background to change to black except in cases where that background is actually the right file type. | 8
+15 | The backgrounds should stop cycling if the user closes the desktop client | 2
+16 | Users should be able to preview the images of a channel before they subscribe to it | 2
+17 | As a user, I can select multiple channels | 8
 
 ---
 
@@ -69,7 +68,7 @@ ID | Functional Requirements | Approximate Hours
 6 | As a user, I can favorite a background | 32
 7 | As a user, I can select a channel for all favorite backgrounds | 4
 8 | As a user, I can subscribe to other users favorites | 16
-
+9 | As a user, I should be able to find an image in that has been cycled and save it to another directory | 4
 ---
 
 ## Use cases
