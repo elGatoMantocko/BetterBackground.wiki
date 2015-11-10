@@ -36,12 +36,12 @@ ID | Functional Requirements | Hours
 8 | As a user, I should be able to find an image in that has been cycled and save it to another directory | 4
 9 | As a user, I should be able to choose a channel to set as my background | 16
 10 | Users background should change according to what channel they select | 16
-11 | A user should be able to skip the current background displayed | 4
+11 | The client should skip URLs which take too long to respond. | 4
 12 | Wallpapers should be displayed in a timely manner that doesn't fluctuate | 8
 13 | Users should be able to authenticate to their account from the client | 8
 14 | Images from the active channel should be synced to the client | 8
 15 | The background should respond to the users weather at their location | 16
-16 | Backgrounds are biased towards darker images at night | 8
+16 | The client should catch file types that cause the background to change to black except in cases where that background is actually the right file type. | 8
 17 | Users should be able to pause cycling of backgrounds | 8
 18 | Users should be able to unpause cycling of backgrounds | 2
 19 | Users should be able to open the web url of the image | 2
@@ -240,4 +240,3 @@ ID | Non-functional Requirements
 --- | ---
 1. User clicks on system tray icon | 2. Display desktop client
 3. User selects weather checkbox | 4. Client makes channels selectable and returns to previously selected channel(s)
-
