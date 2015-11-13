@@ -21,6 +21,5 @@ ID | Instructions | Expected Result | Severity
 11 | Follow steps in test 10, from the file save dialog, enter "test.pdf" and confirm | A PDF file should be saved that contains the contents of the Results pane | 2
 12 | Follow steps in test 1, from the Results pane, click "Close" | The main page of the app should again become visible | 2
 13 | Click "As text" from the Questions pane, enter "What is a galaxy?", click "As text" from the Reference pane, enter "A galaxy is a cluster of stars", click submit | The results pane should eventually display "A galaxy is a cluster of stars" | 2
-14 | Click "As text" from the Questions pane, enter "BLAH BLAH HNNNGGGGGGGGGGGGGGGGGG", and click submit 
-| An error message should be displayed stating no question marks | 3
+14 | Click "As text" from the Questions pane, enter "BLAH BLAH HNNNGGGGGGGGGGGGGGGGGG", and click submit | An error message should be displayed stating no question marks | 3
 15 | Click "From file" from the Questions pane, click "Browse", select a file that is *not* jpeg, jpg, png, bmp, or pdf | An error message should be displayed regarding unsupported file type | 3
