@@ -6,3 +6,5 @@ ID | Defect | Severity
 2 | Results from a text search are never displayed | 2
 3 | A progress dialog does not open upon submitting a pdf based answer search | 3
 4 | Results from a pdf search are never displayed | 1
+5 | The history pane is not populated with the latest search upon submission of a text search | 2
+6 | The history pane is not populated with the latest search upon submission of a pdf search | 2
