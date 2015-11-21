@@ -8,3 +8,4 @@ ID | Defect | Severity
 4 | Results from a pdf search are never displayed | 1
 5 | The history pane is not populated with the latest search upon submission of a text search | 2
 6 | The history pane is not populated with the latest search upon submission of a pdf search | 2
+7 | Clicking "Export PDF" does not open a file saving dialog box | 1
