@@ -13,3 +13,4 @@ ID | Defect | Severity
 9 | Entering a question that does not end in a question mark (?) does NOT throw an err, but it should | 3
 10 | Selecting a file that is NOT one of jpeg, jpg, png, bmp, or pdf is NOT throwing an error, but it should | 3
 11 | Uploading a file halts the entire application until it has finished processing | 3
+12 | Users can select and deselect the "from file" option, but clicking on "as text" does nothing | 3
