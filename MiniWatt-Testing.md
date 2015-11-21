@@ -3,3 +3,6 @@
 ID | Defect | Severity
 --- | --- | ---
 1 | A progress dialog does not open upon submitting a text based answer search | 3
+2 | Results from a text search are never displayed | 2
+3 | A progress dialog does not open upon submitting a pdf based answer search | 3
+4 | Results from a pdf search are never displayed | 1
