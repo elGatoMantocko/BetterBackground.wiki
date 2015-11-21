@@ -10,3 +10,5 @@ ID | Defect | Severity
 6 | The history pane is not populated with the latest search upon submission of a pdf search | 2
 7 | Clicking "Export PDF" does not open a file saving dialog box | 1
 8 | Further export testing is not testable due to the previous critical error (7) | -
+9 | Entering a question that does not end in a question mark (?) does NOT throw an err, but it should | 3
+10 | Selecting a file that is NOT one of jpeg, jpg, png, bmp, or pdf is NOT throwing an error, but it should | 3
